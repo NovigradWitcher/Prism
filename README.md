@@ -1,3 +1,9 @@
+- This is a fork of Prism.
+- Only changes are as follows:
+  - Package name is changed to Spotify's as some OEMS have features reserved for Spotify's package name.
+  - Added a sync workflow to fetch commits from upstream and rebase these changes above the latest commits.
+  - Added a build workflow to generate a release.
+
 <div align="center">
 
 <img src="docs/screenshots/icon.png" width="96" alt="Prism app icon">
@@ -71,6 +77,7 @@ Everything is worked out on your phone. See every change in the [changelog](CHAN
 <td width="50%">
 
 ### Lyrics, word by word
+
 Lyrics from ten sources, with translations and pronunciation for languages like Korean, Japanese and Arabic. Pick from six styles, or turn the cover and lyrics into a full-screen lyric video.
 
 </td>
@@ -81,6 +88,7 @@ Lyrics from ten sources, with translations and pronunciation for languages like 
 <td>
 
 ### Sing and DJ mode
+
 **Sing** takes the singer's voice out of the song, so you can sing along to the real track. **DJ mode** puts your queue in an order where each song blends into the next.
 
 </td>
@@ -91,6 +99,7 @@ Lyrics from ten sources, with translations and pronunciation for languages like 
 <td>
 
 ### Mixes made on your phone
+
 Daily Mixes, new music from your artists, and a radio that keeps playing when your queue ends. Your listening history never leaves your phone.
 
 </td>
@@ -101,6 +110,7 @@ Daily Mixes, new music from your artists, and a radio that keeps playing when yo
 <td>
 
 ### Replay and Rewind
+
 See your top songs, artists and genres for any time you pick. Every December, you get a **Rewind** story of your year to share.
 
 </td>
@@ -111,6 +121,7 @@ See your top songs, artists and genres for any time you pick. Every December, yo
 <td>
 
 ### Find songs, and podcasts too
+
 Find out what song is playing around you. Listen to podcasts with speed control, skip buttons, and a memory of where you stopped.
 
 </td>
@@ -121,6 +132,7 @@ Find out what song is playing around you. Listen to podcasts with speed control,
 <td>
 
 ### No account needed
+
 Make playlists and save albums without signing in. Or sign in to sync your likes, playlists, albums and artists with YouTube Music.
 
 </td>
@@ -138,20 +150,20 @@ Big lyrics, music videos and Sing, with screens made for a remote. Your phone ca
 
 ### And more
 
-| | |
-|---|---|
-| **Make it yours** | Colors, fonts, icons, backgrounds, and layouts for the player and lyrics. Save them as a Look, share it, or try one from the community. |
-| **Lock screen player** | Turn it on to see the cover, controls and lyrics on your lock screen. |
-| **Offline** | Download songs with their lyrics and covers. Prism can also download songs you'll likely play next, and it plays your own music files. Artist pages work offline too. |
-| **Sound** | Equalizer, headphone correction, even volume between songs, crossfades, speed and pitch, and lossless playback of your own files. |
-| **Play anywhere** | Send music to Chromecast, Google TV and other speakers and TVs on your Wi-Fi. Control Prism from a browser, or move playback to another phone. |
-| **Listen together** | Phones on the same Wi-Fi play in step, and friends can add songs to your queue. Make a shared Blend playlist with a friend from a QR code. |
-| **Music videos** | Switch any song to its official video in one tap, with the lyrics still in sync. |
-| **Bring your history** | Bring in your plays and playlists from Spotify's data download, YouTube Music or Last.fm. They stay on your phone. |
+|                            |                                                                                                                                                                                 |
+| -------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Make it yours**          | Colors, fonts, icons, backgrounds, and layouts for the player and lyrics. Save them as a Look, share it, or try one from the community.                                         |
+| **Lock screen player**     | Turn it on to see the cover, controls and lyrics on your lock screen.                                                                                                           |
+| **Offline**                | Download songs with their lyrics and covers. Prism can also download songs you'll likely play next, and it plays your own music files. Artist pages work offline too.           |
+| **Sound**                  | Equalizer, headphone correction, even volume between songs, crossfades, speed and pitch, and lossless playback of your own files.                                               |
+| **Play anywhere**          | Send music to Chromecast, Google TV and other speakers and TVs on your Wi-Fi. Control Prism from a browser, or move playback to another phone.                                  |
+| **Listen together**        | Phones on the same Wi-Fi play in step, and friends can add songs to your queue. Make a shared Blend playlist with a friend from a QR code.                                      |
+| **Music videos**           | Switch any song to its official video in one tap, with the lyrics still in sync.                                                                                                |
+| **Bring your history**     | Bring in your plays and playlists from Spotify's data download, YouTube Music or Last.fm. They stay on your phone.                                                              |
 | **Connect other services** | Optional Last.fm scrobbling and Discord status. Spotify connects through a free developer app you make yourself, not a regular Spotify sign-in, and Prism walks you through it. |
-| **Android Auto** | Your library, your mixes, and lyrics on the car screen. |
-| **Your language** | Prism comes in 31 languages. They were translated by AI (Claude), so [corrections are welcome](CONTRIBUTING.md#translations). |
-| **Slower phones** | Performance mode is one switch that makes Prism much lighter to run. |
+| **Android Auto**           | Your library, your mixes, and lyrics on the car screen.                                                                                                                         |
+| **Your language**          | Prism comes in 31 languages. They were translated by AI (Claude), so [corrections are welcome](CONTRIBUTING.md#translations).                                                   |
+| **Slower phones**          | Performance mode is one switch that makes Prism much lighter to run.                                                                                                            |
 
 <img src="docs/screenshots/android-auto-lyrics.jpg" width="600" alt="Prism on Android Auto, the sung line shown in place of the song title">
 
