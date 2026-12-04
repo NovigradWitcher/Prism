@@ -23,7 +23,7 @@ android {
     compileSdk = 37
 
     defaultConfig {
-        applicationId = "com.prism.music"
+        applicationId = "com.spotify.music"
         minSdk = 26
         targetSdk = 36
         versionCode = 70
